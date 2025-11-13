@@ -1,0 +1,13 @@
+/* Marcadores customizados */
+.custom-marker-1 li::marker {
+  color: #7b284f;
+}
+
+.custom-marker-2 li::marker {
+  color: #854632ff;
+}
+
+.custom-marker-3 li::marker {
+  font-weight: bold;
+  color: #854632ff;
+}

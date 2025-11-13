@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap"
+      rel="stylesheet" />
+
+    <!-- Reset CSS -->
+    <link
+      rel="stylesheet"
+      href="./src/css/reset.css" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              stone: { 100: "#f3e6d8", 600: "#5f574e", 900: "#302d2c" },
+              gray: { 700: "#374151", 800: "#1f2937", 900: "#111827" },
+              rose: { 700: "#be123c", 800: "#7b284f" },
+            },
+            fontFamily: {
+              outfit: ["Outfit", "sans-serif"],
+              "young-serif": ["Young Serif", "serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <title>Rock Heroes - Carrossel de imagens</title>
+  </head>
+
+  <body
+    class="bg-gray-900 min-h-screen flex flex-col items-center justify-start p-4">
+    <main
+      role="main"
+      class="w-full md:max-w-[1080px] bg-white md:pt-6 md:px-6 md:pb-4 my-0 md:my-10 md:rounded-[20px] mx-auto flex flex-col">
+      <!-- Banner principal -->
+      <div class="w-full md:p-5 overflow-hidden">
+        <img
+          class="w-full md:rounded-[20px] aspect-video object-cover"
+          src="./src/images/rockheroes.webp"
+          alt="Gata listrada cinza e fofa deitada na grama com a cabeça levantada" />
+      </div>
+
+      <!-- Conteúdo -->
+      <article class="w-full p-5">
+        <h1
+          class="text-4xl text-rose-800 font-bold tracking-wider md:text-5xl font-young-serif">
+          Rock Heroes
+        </h1>
+        <hr class="my-6 border-rose-700 h-[1px]" />
+        <p class="text-lg md:text-xl text-stone-900 font-outfit">
+          Rock Heroes chegou para provar que atitude tem sete vidas! Prepare-se
+          para miados potentes, riffs de arrepiar e performances felinas que vão
+          fazer você ronronar no ritmo do rock’n roll!
+        </p>
+        <hr class="my-7 border-rose-700 h-[1px]" />
+        <h3
+          class="text-2xl text-rose-800 font-base tracking-wider md:text-3xl font-young-serif">
+          Reza a lenda...
+        </h3>
+        <hr class="my-7 border-rose-700 h-[1px]" />
+        <p class="text-lg md:text-xl text-stone-900 font-outfit mb-6">
+          Reza a lenda que antes mesmo das guitarras distorcidas, os gatos já
+          faziam rock nos telhados da vizinhança. Miavam alto como vocais de
+          arena, arranhavam sofás como riffs de guitarra e desfilavam com pelos
+          desgrenhados, no maior estilo anos 70. Alguns dizem até que foram eles
+          que ensinaram os humanos a ter pose de rockstar! <br /><br />
+          Dos telhados ao palco, os gatos sempre tiveram alma de rock.
+          Desfilavam pelos corredores como verdadeiros astros, com pelos
+          desgrenhados dignos de jaquetas de couro e olhares que inspiraram mais
+          de um guitarrista. Seus miados? Solos noturnos que ecoavam como hinos
+          rebeldes. Desde então, os felinos seguem como heróis ocultos do rock
+          n’ roll — livres, ousados e cheios de atitude. <br /><br />
+          Entre no clima, vista a jaqueta de couro e venha conhecer os
+          verdadeiros heróis do rock felino! Navegue sobre as imagens abaixo
+          para saber mais.
+        </p>
+        <hr class="my-7 border-rose-700 h-[1px]" />
+      </article>
+
+      <!-- Carrossel -->
+      <div
+        class="carousel relative max-w-[793px] mx-auto overflow-hidden md:rounded-[15px] aspect-video mb-6"
+        role="region"
+        aria-label="Carrossel de gatos roqueiros">
+        <div
+          class="slides flex items-center transition-transform duration-500 h-full">
+          <div class="w-full flex-none h-full">
+            <img
+              src="./src/images/miaujagger.jpg"
+              class="w-full h-full md:rounded-[15px] block object-contain md:object-cover"
+              alt="Gato parecido com Mick Jagger" />
+          </div>
+          <div class="w-full flex-none h-full">
+            <img
+              src="./src/images/freddiepurrcury.webp"
+              class="w-full h-full md:rounded-[15px] block object-contain md:object-cover"
+              alt="Gato parecido com Freddie Mercury" />
+          </div>
+          <div class="w-full flex-none h-full">
+            <img
+              src="./src/images/davidcovercat.webp"
+              class="w-full h-full md:rounded-[15px] block object-contain md:object-cover"
+              alt="Gato parecido com David Coverdale" />
+          </div>
+          <div class="w-full flex-none h-full">
+            <img
+              src="./src/images/axlrons.webp"
+              class="w-full h-full md:rounded-[15px] block object-contain md:object-cover"
+              alt="Gato parecido com Axl Rose" />
+          </div>
+          <div class="w-full flex-none h-full">
+            <img
+              src="./src/images/brucespringscat.webp"
+              class="w-full h-full md:rounded-[15px] block object-contain md:object-cover"
+              alt="Gato parecido com Bruce Springsteen" />
+          </div>
+        </div>
+
+        <!-- Botões -->
+        <button
+          type="button"
+          aria-label="Slide anterior"
+          class="btn-prev absolute top-1/2 -translate-y-1/2 left-4 flex h-[35px] w-[35px] items-center justify-center rounded-full border-0 bg-white text-[21px] text-black shadow-md transition-all duration-300 hover:bg-rose-800 hover:text-white hover:scale-110">
+          &#10094;
+        </button>
+
+        <button
+          type="button"
+          aria-label="Próximo slide"
+          class="btn-next absolute top-1/2 -translate-y-1/2 right-4 flex h-[35px] w-[35px] items-center justify-center rounded-full border-0 bg-white text-[21px] text-black shadow-md transition-all duration-300 hover:bg-rose-800 hover:text-white hover:scale-110">
+          &#10095;
+        </button>
+      </div>
+
+      <!-- Descrições -->
+      <div
+        class="descriptions relative w-full max-w-[793px] min-h-[250px] mt-4 pb-6 mx-auto px-5 text-lg font-outfit md:min-h-[100px]">
+        <p class="slide-description">
+          <span class="text-rose-800 font-bold">Miau Jagger</span> – O Líder da
+          Rolling Felinos! Com a jaqueta mais estilosa da cena roqueira, para
+          Miau Jagger a energia felina é pura atitude rock’n’roll!
+        </p>
+        <p class="slide-description hidden">
+          <span class="text-rose-800 font-bold">Freddie Purrcury</span> – A
+          Majestade Felina! Com uma voz que alcança o impossível e uma presença
+          de palco digna da realeza, ele é o campeão. "We will, we will rock
+          you... and then take a nap."
+        </p>
+        <p class="slide-description hidden">
+          <span class="text-rose-800 font-bold">David Covercat</span> – O
+          ronronado da Serpente Branca! Com seu miado rouco inconfundível,
+          lidera a banda Whitesnake... digo, White Snacks. "Is this love that
+          I'm feeling?" Sim, é amor por petiscos.
+        </p>
+        <p class="slide-description hidden">
+          <span class="text-rose-800 font-bold">Axl Rons</span> – Bem-vindo à
+          selva, onde a grama é verde e os gatos são bonitos. Com sua bandana e
+          atitude indomável, ele te levará para a "Paradise Kitty".
+        </p>
+        <p class="slide-description hidden">
+          <span class="text-rose-800 font-bold">Bruce Springscat</span> – O
+          Chefe! Nascido para correr... atrás de bolinhas de lã. Suas canções
+          contam histórias sobre a vida dura nas ruas. Um verdadeiro herói da
+          classe operária felina.
+        </p>
+      </div>
+
+      <!-- Logo -->
+      <div class="max-w-[200px] w-full mx-auto mt-auto mb-6">
+        <figure class="w-full md:p-5">
+          <img
+            class="w-full"
+            src="./src/images/logo_nanquim.png"
+            alt="Logo Rock Heroes" />
+        </figure>
+      </div>
+    </main>
+
+    <footer class="py-8">
+      <p class="w-full text-center text-sm text-stone-400">
+        &copy; 2025 Rock Heroes. Todos os direitos reservados.
+      </p>
+    </footer>
+
+    <script
+      src="./src/js/script.js"
+      defer></script>
+  </body>
+</html>
